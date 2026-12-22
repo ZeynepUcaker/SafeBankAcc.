@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "SafeBankAcc.": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
